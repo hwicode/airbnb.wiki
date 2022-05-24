@@ -17,7 +17,7 @@
 "><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/83114018?v=4" /></a></td>
         <td align = "center"><a href="https://github.com/HyungMinKang"><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/58967292?v=4" /></a></td>
         <td align = "center"><a href="https://github.com/devjun10
-"><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/95541996?v=4" /></a></td>
+"><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/92818747?v=4" /></a></td>
         <td align = "center"><a href="https://github.com/hwicode"><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/78679084?v=4" /></a></td>
     </tbody>
     <tr>
