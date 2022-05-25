@@ -17,3 +17,5 @@
 ### 공유 버튼
 - copy link 만 하기
 
+### Jetpack Compose
+- 숙소 상세 페이지를 컴포즈로 구현할 예정
