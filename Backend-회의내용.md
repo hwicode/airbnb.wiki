@@ -169,11 +169,11 @@
 <br/><br/><br/><br/>
 
 ## 2022년 6월 6일 (월) Todo 
-- [ ]Git Action 자동배포 code deploy로 변경
+- [ ] Git Action 자동배포 code deploy로 변경
 - [x] Mock API 수정
 - [x] 서버 환경 설정(VPC, Redis 설치)
 - [x] 데이터 가공
-- [ ]어드민 페이지 생성
+- [x] 어드민 페이지 생성
 
 <br/><br/>
 
