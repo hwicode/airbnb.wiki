@@ -156,3 +156,52 @@
 
 </div>
 </details>
+
+<details>
+<summary>:pushpin: 3주차 </summary>
+<div markdown="1">
+
+## :paperclip: 3주차 목표 
+
+- [x] 자동배포
+- [ ] 리팩토링 및 테스트코드 작성 
+- [ ] 못한 부분 구현
+
+<br/><br/><br/><br/>
+
+## 2022년 6월 6일 (월) Todo 
+- [ ]Git Action 자동배포 code deploy로 변경
+- [x] Mock API 수정
+- [x] 서버 환경 설정(VPC, Redis 설치)
+- [x] 데이터 가공
+- [ ]어드민 페이지 생성
+
+<br/><br/>
+
+## 2022년 6월 7일 (화) Todo 
+- [ ] code deploy로 바꾸기
+
+
+<br/><br/>
+
+## 2022년 6월 8일 (수) Todo 
+- [x] API 마무리 작업
+- [x] 자동배포
+
+<br/><br/>
+
+## 2022년 6월 9일 (목) Todo 
+- [x] API 맞추기
+
+
+<br/><br/>
+
+## 2022년 6월 3일 (금) Todo 
+- [x] PR 작성 및 마무리
+- [ ] Git Conflict 마무리
+
+
+<br/><br/>
+
+</div>
+</details>
