@@ -1,4 +1,4 @@
-안드로이드 회의내용정리 문서입니다. 
+안드로이드 회의내용을 정리한 문서입니다. 
 
 <details>
 <summary>:pushpin: 1주차 </summary>
