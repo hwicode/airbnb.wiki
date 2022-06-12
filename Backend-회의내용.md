@@ -1,5 +1,6 @@
-## 백엔드 회의 내용 정리 
 백엔드 회의 내용을 정리한 문서입니다. 
+
+<br/>
 
 <details>
 <summary>:pushpin: 1주차 </summary>
